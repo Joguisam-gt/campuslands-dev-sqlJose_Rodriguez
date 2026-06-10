@@ -1,10 +1,3 @@
-export {};
-
-// Ejercicio 1: Introduccion a TypeScript
-// Contexto: Videojuegos Shooter
-
-// TODO: declara las variables tipadas del jugador.
-
 // Ejercicio 01: Variables y constantes - videojuegos shooter
 // Versión adaptada a TypeScript
 
